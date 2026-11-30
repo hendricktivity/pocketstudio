@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 03: CapCut Video Editing | PocketStudio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress"></div>
+
+  <nav class="navbar">
+    <a href="index.html" class="logo"><span class="logo-mark">P</span> PocketStudio</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="page1-capture.html">1. Camera</a></li>
+      <li><a href="page2-lightroom.html">2. Lightroom</a></li>
+      <li><a href="page3-capcut.html" class="active">3. CapCut</a></li>
+    </ul>
+  </nav>
+
+  <!-- MODULE HERO -->
+  <header class="module-hero">
+    <div>
+      <div class="breadcrumb"><a href="index.html">Home</a> / <span>Module 03</span></div>
+      <span class="badge">Module 03 • Prepared by Tommy</span>
+      <h1>Mobile Video Editing &amp; <span class="gradient-text">Crisp Exports</span></h1>
+      <p style="color:#94a3b8; max-width:560px;">
+        Transform raw clips into smooth, scroll-stopping reels inside CapCut Mobile. Master timeline cuts, dynamic Keyframe zooms, and platform-safe export settings.
+      </p>
+      <div class="meta-chips">
+        <span class="meta-chip">Timeline Cuts</span>
+        <span class="meta-chip">Keyframes</span>
+        <span class="meta-chip">1080p / 4K Exports</span>
+      </div>
+    </div>
+    <div class="module-stat-card">
+      <h4>CapCut Workflow Goals</h4>
+      <ul class="checklist">
+        <li>Cut dead air every 2–3 seconds for tight pacing</li>
+        <li>Animate smooth zooms with Diamond Keyframes</li>
+        <li>Match Resolution &amp; FPS to your target platform</li>
+        <li>Score 80%+ on the Final Mobile Creator Quiz</li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- MULTIMEDIA SHOWCASE -->
+    <div class="grid-2 reveal" style="align-items: stretch;">
+      <div class="card">
+        <span class="badge">Visual Infographic</span>
+        <h3>Best Mobile Export Settings</h3>
+        <p style="flex: 0; margin-bottom: 1rem;">Learn when to choose 1080p vs. 4K and 30fps vs. 60fps so social apps don't blur your video.</p>
+        <div class="media-frame" style="margin-top: auto;">
+          <div class="media-topbar"><div class="dots"><i></i><i></i><i></i></div><span class="mono">capcut-export.png</span></div>
+          <img src="assets/infographics/capcut-export.png"
+               onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=80';"
+               alt="Infographic comparing 1080p vs 4K resolution and 30fps vs 60fps frame rates">
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="badge">Phone Screen Tutorial</span>
+        <h3>CapCut Cuts &amp; Keyframe Zooms</h3>
+        <p style="flex: 0; margin-bottom: 1rem;">Step-by-step phone recording demonstrating timeline trimming and keyframe motion.</p>
+        <div class="media-frame" style="margin-top: auto;">
+          <div class="media-topbar"><div class="dots"><i></i><i></i><i></i></div><span class="mono">capcut-demo.mp4</span></div>
+          <video controls preload="metadata" poster="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=900&q=80">
+            <source src="assets/videos/capcut-demo.mp4" type="video/mp4">
+            Your browser does not support HTML5 video.
+          </video>
+        </div>
+      </div>
+    </div>
+
+    <!-- INTERACTIVE #4A: CAPCUT EXPORT RECOMMENDER -->
+    <section class="interactive-box reveal">
+      <span class="badge">Bonus Interactive Tool • Export Calculator</span>
+      <h2>Smart CapCut Export Settings Recommender</h2>
+      <p style="color:#94a3b8;">Select where you plan to upload your video to get the ideal CapCut export preset:</p>
+
+      <div class="export-tabs">
+        <button class="btn-glass export-btn active-toggle" data-platform="tiktok">TikTok</button>
+        <button class="btn-glass export-btn" data-platform="reels">Instagram Reels</button>
+        <button class="btn-glass export-btn" data-platform="youtube">YouTube 16:9</button>
+      </div>
+
+      <div class="export-result-grid">
+        <div class="export-metric"><small>Resolution</small><strong id="expRes">1080p HD</strong></div>
+        <div class="export-metric"><small>Frame Rate</small><strong id="expFps">60 FPS</strong></div>
+        <div class="export-metric"><small>Aspect Ratio</small><strong id="expRatio">9:16 Vertical</strong></div>
+        <div class="export-metric" style="text-align:left;"><small>Pro Tip</small><span id="expTip" style="font-size:0.82rem; color:#e2e8f0;">TikTok compresses 4K heavily—1080p at 60fps stays sharpest.</span></div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE #4B: 5-QUESTION POP QUIZ -->
+    <section class="interactive-box reveal">
+      <span class="badge">Interactive Feature #04 • Knowledge Check</span>
+      <h2>5-Question Mobile Creator Pop Quiz</h2>
+      <p style="color:#94a3b8; margin-bottom:1.5rem;">Test your mastery across all three PocketStudio modules:</p>
+
+      <form id="quizForm">
+        <div class="quiz-question">
+          <p>1. Which camera feature prevents brightness from jumping while shooting?</p>
+          <label class="quiz-option"><input type="radio" name="q1" value="a"> A. AE/AF Lock</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="b"> B. Digital Zoom</label>
+          <label class="quiz-option"><input type="radio" name="q1" value="c"> C. Auto Flash</label>
+        </div>
+
+        <div class="quiz-question">
+          <p>2. How many equal sections does the Rule of Thirds grid divide your screen into?</p>
+          <label class="quiz-option"><input type="radio" name="q2" value="a"> A. 4 sections (2x2)</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="b"> B. 9 sections (3x3)</label>
+          <label class="quiz-option"><input type="radio" name="q2" value="c"> C. 12 sections (3x4)</label>
+        </div>
+
+        <div class="quiz-question">
+          <p>3. Which Lightroom Mobile tool adjusts the Hue, Saturation, and Luminance of one specific color?</p>
+          <label class="quiz-option"><input type="radio" name="q3" value="a"> A. Crop Tool</label>
+          <label class="quiz-option"><input type="radio" name="q3" value="b"> B. Vignette</label>
+          <label class="quiz-option"><input type="radio" name="q3" value="c"> C. Color Mix (HSL)</label>
+        </div>
+
+        <div class="quiz-question">
+          <p>4. In CapCut Mobile, what tool creates smooth zoom-in or pan motion between two points?</p>
+          <label class="quiz-option"><input type="radio" name="q4" value="a"> A. Keyframes</label>
+          <label class="quiz-option"><input type="radio" name="q4" value="b"> B. Mute Audio</label>
+          <label class="quiz-option"><input type="radio" name="q4" value="c"> C. Freeze Frame</label>
+        </div>
+
+        <div class="quiz-question">
+          <p>5. Which export frame rate gives the smoothest motion for fast-paced mobile Reels/TikTok?</p>
+          <label class="quiz-option"><input type="radio" name="q5" value="a"> A. 15 fps</label>
+          <label class="quiz-option"><input type="radio" name="q5" value="b"> B. 60 fps</label>
+          <label class="quiz-option"><input type="radio" name="q5" value="c"> C. 12 fps</label>
+        </div>
+
+        <button type="submit" class="btn">Submit Quiz &amp; Check Score</button>
+      </form>
+      <div id="quizResult" class="quiz-result-banner"></div>
+    </section>
+
+    <div class="module-nav">
+      <a href="page2-lightroom.html" class="btn-glass">← Prev: Module 02 (Lightroom)</a>
+      <a href="index.html" class="btn">Back to PocketStudio Home ↑</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 <strong>PocketStudio</strong> — Module 03 by Tommy</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

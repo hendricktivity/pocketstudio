@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 02: Lightroom Mobile | PocketStudio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress"></div>
+
+  <nav class="navbar">
+    <a href="index.html" class="logo"><span class="logo-mark">P</span> PocketStudio</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="page1-capture.html">1. Camera</a></li>
+      <li><a href="page2-lightroom.html" class="active">2. Lightroom</a></li>
+      <li><a href="page3-capcut.html">3. CapCut</a></li>
+    </ul>
+  </nav>
+
+  <!-- MODULE HERO -->
+  <header class="module-hero">
+    <div>
+      <div class="breadcrumb"><a href="index.html">Home</a> / <span>Module 02</span></div>
+      <span class="badge">Module 02 • Prepared by Muqridz</span>
+      <h1>Mobile Photo Retouching &amp; <span class="gradient-text">Color Grading</span></h1>
+      <p style="color:#94a3b8; max-width:560px;">
+        Turn flat smartphone photos into rich, magazine-ready visuals using Lightroom Mobile and Snapseed. Balance light first, then sculpt individual colors with HSL.
+      </p>
+      <div class="meta-chips">
+        <span class="meta-chip">Light Sliders</span>
+        <span class="meta-chip">HSL Color Mix</span>
+        <span class="meta-chip">Snapseed Selective</span>
+      </div>
+    </div>
+    <div class="module-stat-card">
+      <h4>3-Step Grading Formula</h4>
+      <ul class="checklist">
+        <li>Step 1: Fix Exposure, Highlights &amp; Shadows</li>
+        <li>Step 2: Set White Balance (Temp &amp; Tint)</li>
+        <li>Step 3: Fine-tune skies &amp; skin tones in HSL</li>
+        <li>Test live edits in our Interactive Grading Lab</li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- MULTIMEDIA SHOWCASE -->
+    <div class="grid-2 reveal" style="align-items: stretch;">
+      <div class="card">
+        <span class="badge">Visual Cheat Sheet</span>
+        <h3>Light vs. Color Sliders</h3>
+        <p style="flex: 0; margin-bottom: 1rem;">Understand exactly what Exposure, Highlights, Shadows, Vibrance, and HSL do to your photo.</p>
+        <div class="media-frame" style="margin-top: auto;">
+          <div class="media-topbar"><div class="dots"><i></i><i></i><i></i></div><span class="mono">lightroom-sliders.png</span></div>
+          <img src="assets/infographics/lightroom-sliders.png"
+               onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=900&q=80';"
+               alt="Infographic cheat sheet explaining Lightroom Mobile Light and Color sliders">
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="badge">Phone Screen Tutorial</span>
+        <h3>Live Grading in Lightroom Mobile</h3>
+        <p style="flex: 0; margin-bottom: 1rem;">Watch a flat raw photo transform in 15 seconds using mobile Light &amp; Color panels.</p>
+        <div class="media-frame" style="margin-top: auto;">
+          <div class="media-topbar"><div class="dots"><i></i><i></i><i></i></div><span class="mono">lightroom-demo.mp4</span></div>
+          <video controls preload="metadata" poster="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80">
+            <source src="assets/videos/lightroom-demo.mp4" type="video/mp4">
+            Your browser does not support HTML5 video.
+          </video>
+        </div>
+      </div>
+    </div>
+
+    <!-- INTERACTIVE #3A: BEFORE & AFTER SLIDER -->
+    <section class="interactive-box reveal" style="text-align:center;">
+      <span class="badge">Interactive Feature #03 • Real-Time Comparison</span>
+      <h2>Before &amp; After Color Grading Slider</h2>
+      <p style="color:#94a3b8;">Drag the cyan handle left and right to compare the raw smartphone shot against the Lightroom Mobile edit.</p>
+
+      <div class="slider-container">
+        <span class="ba-tag ba-before mono">BEFORE • RAW</span>
+        <span class="ba-tag ba-after mono">AFTER • GRADED</span>
+        <img src="assets/images/raw-photo.jpg"
+             onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1100&q=80';this.style.filter='saturate(35%) contrast(85%) brightness(95%)';"
+             alt="Unedited raw smartphone photograph before color grading">
+        <img src="assets/images/graded-photo.jpg" id="afterImg"
+             onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1100&q=80';this.style.filter='saturate(145%) contrast(118%) brightness(105%)';"
+             alt="Color graded smartphone photograph edited in Lightroom Mobile">
+        <div class="slider-line" id="sliderLine"></div>
+        <div class="slider-handle" id="sliderHandle">⇄</div>
+        <input type="range" min="0" max="100" value="50" id="compareRange" class="slider-range" aria-label="Before and after comparison slider">
+      </div>
+    </section>
+
+    <!-- INTERACTIVE #3B: LIVE LIGHTROOM MINI-SIMULATOR -->
+    <section class="interactive-box reveal">
+      <span class="badge">Bonus Interactive Lab • Try It Yourself</span>
+      <h2>Live Lightroom Slider Simulator</h2>
+      <p style="color:#94a3b8;">Adjust the mobile editing sliders below and watch the photograph respond instantly.</p>
+
+      <div class="lr-lab-grid">
+        <div class="media-frame" style="margin-top:0;">
+          <img id="lrPreviewImg"
+               src="assets/images/raw-photo.jpg"
+               onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80';"
+               alt="Interactive Lightroom simulator preview image"
+               style="min-height:300px; transition:filter 0.1s linear;">
+        </div>
+
+        <div class="lr-controls">
+          <div class="lr-slider-group">
+            <label><span>Exposure</span><span id="valExp" class="mono" style="color:#00e5ff;">100%</span></label>
+            <input type="range" id="lrExp" min="60" max="150" value="100">
+          </div>
+          <div class="lr-slider-group">
+            <label><span>Contrast</span><span id="valCon" class="mono" style="color:#00e5ff;">100%</span></label>
+            <input type="range" id="lrCon" min="60" max="160" value="100">
+          </div>
+          <div class="lr-slider-group">
+            <label><span>Saturation</span><span id="valSat" class="mono" style="color:#00e5ff;">100%</span></label>
+            <input type="range" id="lrSat" min="0" max="200" value="100">
+          </div>
+          <div class="lr-slider-group">
+            <label><span>Warmth (Temp)</span><span id="valWarm" class="mono" style="color:#00e5ff;">0%</span></label>
+            <input type="range" id="lrWarm" min="0" max="60" value="0">
+          </div>
+          <button id="lrResetBtn" class="btn-glass" style="justify-content:center; margin-top:0.4rem;">Reset All Sliders</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="module-nav">
+      <a href="page1-capture.html" class="btn-glass">← Prev: Module 01 (Camera)</a>
+      <a href="page3-capcut.html" class="btn">Next: Module 03 (CapCut Video) →</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 <strong>PocketStudio</strong> — Module 02 by Muqridz</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

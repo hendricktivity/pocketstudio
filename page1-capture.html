@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 01: Camera Mastery | PocketStudio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress"></div>
+
+  <nav class="navbar">
+    <a href="index.html" class="logo"><span class="logo-mark">P</span> PocketStudio</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="page1-capture.html" class="active">1. Camera</a></li>
+      <li><a href="page2-lightroom.html">2. Lightroom</a></li>
+      <li><a href="page3-capcut.html">3. CapCut</a></li>
+    </ul>
+  </nav>
+
+  <!-- MODULE HERO -->
+  <header class="module-hero">
+    <div>
+      <div class="breadcrumb"><a href="index.html">Home</a> / <span>Module 01</span></div>
+      <span class="badge">Module 01 • Prepared by Nordia</span>
+      <h1>Smartphone Camera Mastery &amp; <span class="gradient-text">Composition</span></h1>
+      <p style="color:#94a3b8; max-width:560px;">
+        No editing app can save a blurry, overexposed shot. Learn how to frame subjects with the Rule of Thirds, lock exposure manually, and use natural light like a pro.
+      </p>
+      <div class="meta-chips">
+        <span class="meta-chip">Grid 3x3</span>
+        <span class="meta-chip">AE/AF Lock</span>
+        <span class="meta-chip">Natural Lighting</span>
+      </div>
+    </div>
+    <div class="module-stat-card">
+      <h4>What You'll Master</h4>
+      <ul class="checklist">
+        <li>Aligning subjects on the 4 golden grid points</li>
+        <li>Preventing blown-out skies with Exposure Lock</li>
+        <li>Avoiding digital zoom quality loss</li>
+        <li>Testing composition in the Live Viewfinder Lab</li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 3 CORE TECHNIQUES -->
+    <div class="grid-3 reveal">
+      <div class="card">
+        <div class="step-num">01</div>
+        <h3>Rule of Thirds</h3>
+        <p>Divide your frame into 9 equal boxes and place eyes, horizons, or focal objects directly along the intersecting lines for natural balance.</p>
+      </div>
+      <div class="card">
+        <div class="step-num">02</div>
+        <h3>AE/AF Exposure Lock</h3>
+        <p>Press and hold on your subject for 2 seconds until the yellow lock appears, then slide the sun icon down slightly to keep sky details crisp.</p>
+      </div>
+      <div class="card">
+        <div class="step-num">03</div>
+        <h3>Use 1x Optical Lens</h3>
+        <p>Pinching to zoom crops pixels digitally. Always step physically closer to your subject using your main 1x lens for razor-sharp clarity.</p>
+      </div>
+    </div>
+
+    <!-- MULTIMEDIA SHOWCASE -->
+    <div class="grid-2 reveal" style="align-items: stretch;">
+      <div class="card">
+        <span class="badge">Visual Infographics (3 Guides)</span>
+        <h3>Composition &amp; Lighting Guides</h3>
+        <p style="flex: 0; margin-bottom: 0.8rem;">Select a topic below to view Nordia's custom Canva infographic:</p>
+
+        <!-- 3 Butang Tab Infografik Nordia -->
+        <div style="display:flex; gap:0.45rem; flex-wrap:wrap; margin-bottom:1rem;">
+          <button class="btn-glass info-tab active-toggle"
+                  data-src="assets/infographics/rule-of-thirds.png"
+                  data-label="rule-of-thirds.png"
+                  style="padding:0.4rem 0.8rem; font-size:0.78rem;">
+            1. Rule of Thirds
+          </button>
+          <button class="btn-glass info-tab"
+                  data-src="assets/infographics/leading-lines.png"
+                  data-label="leading-lines.png"
+                  style="padding:0.4rem 0.8rem; font-size:0.78rem;">
+            2. Leading Lines
+          </button>
+          <button class="btn-glass info-tab"
+                  data-src="assets/infographics/lighting-angles.png"
+                  data-label="lighting-angles.png"
+                  style="padding:0.4rem 0.8rem; font-size:0.78rem;">
+            3. Lighting Angles
+          </button>
+        </div>
+
+        <div class="media-frame" style="margin-top:auto;">
+          <div class="media-topbar">
+            <div class="dots"><i></i><i></i><i></i></div>
+            <span class="mono" id="infoFileLabel">rule-of-thirds.png</span>
+          </div>
+          <img id="nordiaInfoImg"
+               src="assets/infographics/rule-of-thirds.png"
+               onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=900&q=80';"
+               alt="Infographic explaining Smartphone Photography composition and lighting">
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="badge">Phone Screen Tutorial</span>
+        <h3>Enabling Grid &amp; AE/AF Lock</h3>
+        <p style="flex: 0; margin-bottom: 1rem;">Watch how to activate the camera grid and pull down exposure manually before shooting.</p>
+
+        <div class="media-frame" style="margin-top:auto;">
+          <div class="media-topbar">
+            <div class="dots"><i></i><i></i><i></i></div>
+            <span class="mono">camera-grid-demo.mp4</span>
+          </div>
+          <video controls preload="metadata" poster="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80">
+            <source src="assets/videos/camera-grid-demo.mp4" type="video/mp4">
+            Your browser does not support HTML5 video.
+          </video>
+        </div>
+      </div>
+    </div>
+
+    <!-- INTERACTIVE #2: LIVE CAMERA VIEWFINDER LAB -->
+    <section class="interactive-box reveal" style="text-align:center;">
+      <span class="badge">Interactive Feature #02 • Hands-On Viewfinder Simulator</span>
+      <h2>Live Rule of Thirds &amp; Exposure Lab</h2>
+      <p style="color:#94a3b8; max-width:600px; margin:0.4rem auto 0;">
+        Toggle the 3x3 camera grid, activate the focus ring, and drag the Exposure (EV) slider to see how locking exposure rescues highlights.
+      </p>
+
+      <div class="lab-controls">
+        <button id="toggleGridBtn" class="btn-glass active-toggle">Grid 3x3: ON ✓</button>
+        <button id="toggleCrossBtn" class="btn-glass">Toggle Focus Ring</button>
+        <div class="ev-box">
+          <span>☀ Exposure:</span>
+          <input type="range" id="evSlider" min="-1.5" max="1.5" step="0.1" value="0" style="accent-color:#00e5ff;">
+          <span id="evValue" class="mono" style="color:#00e5ff; min-width:58px;">0.0 EV</span>
+        </div>
+      </div>
+
+      <div class="grid-demo-wrapper">
+        <img id="camLabImg"
+             src="assets/images/sample-grid.jpg"
+             onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1100&q=80';"
+             alt="Sample smartphone photograph demonstrating Rule of Thirds composition">
+        <div class="thirds-overlay show" id="thirdsOverlay">
+          <div></div><div></div><div></div>
+          <div></div><div></div><div></div>
+          <div></div><div></div><div></div>
+        </div>
+        <div class="crosshair-overlay" id="crossOverlay">
+          <div class="crosshair-ring"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="module-nav">
+      <a href="index.html" class="btn-glass">← Back to Home</a>
+      <a href="page2-lightroom.html" class="btn">Next: Module 02 (Lightroom Grading) →</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 <strong>PocketStudio</strong> — Module 01 by Nordia</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
