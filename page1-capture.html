@@ -26,7 +26,7 @@
       <div class="breadcrumb"><a href="index.html">Home</a> / <span>Module 01</span></div>
       <span class="badge">Module 01 • Prepared by Nordia</span>
       <h1>Smartphone Camera Mastery &amp; <span class="gradient-text">Composition</span></h1>
-      <p style="color:#94a3b8; max-width:560px;">
+      <p style="max-width:560px;">
         No editing app can save a blurry, overexposed shot. Learn how to frame subjects with the Rule of Thirds, lock exposure manually, and use natural light like a pro.
       </p>
       <div class="meta-chips">
@@ -95,12 +95,14 @@
           </button>
         </div>
 
-        <div class="media-frame" style="margin-top:auto;">
+        <div class="media-frame infographic-frame" style="margin-top:auto;">
           <div class="media-topbar">
             <div class="dots"><i></i><i></i><i></i></div>
+            <span class="zoom-hint">🔍 Click to Zoom</span>
             <span class="mono" id="infoFileLabel">rule-of-thirds.png</span>
           </div>
           <img id="nordiaInfoImg"
+               class="zoomable-img"
                src="assets/infographics/rule-of-thirds.png"
                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=900&q=80';"
                alt="Infographic explaining Smartphone Photography composition and lighting">
@@ -129,7 +131,7 @@
     <section class="interactive-box reveal" style="text-align:center;">
       <span class="badge">Interactive Feature #02 • Hands-On Viewfinder Simulator</span>
       <h2>Live Rule of Thirds &amp; Exposure Lab</h2>
-      <p style="color:#94a3b8; max-width:600px; margin:0.4rem auto 0;">
+      <p style="max-width:600px; margin:0.4rem auto 0;">
         Toggle the 3x3 camera grid, activate the focus ring, and drag the Exposure (EV) slider to see how locking exposure rescues highlights.
       </p>
 
@@ -138,8 +140,8 @@
         <button id="toggleCrossBtn" class="btn-glass">Toggle Focus Ring</button>
         <div class="ev-box">
           <span>☀ Exposure:</span>
-          <input type="range" id="evSlider" min="-1.5" max="1.5" step="0.1" value="0" style="accent-color:#00e5ff;">
-          <span id="evValue" class="mono" style="color:#00e5ff; min-width:58px;">0.0 EV</span>
+          <input type="range" id="evSlider" min="-1.5" max="1.5" step="0.1" value="0">
+          <span id="evValue" class="mono" style="min-width:58px;">0.0 EV</span>
         </div>
       </div>
 
